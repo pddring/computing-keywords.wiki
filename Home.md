@@ -12,6 +12,10 @@ If you believe a copyrighted image has been used by mistake please contact the a
 Download
 ========
 You can download all of the posters here: https://github.com/pddring/computing-keywords/archive/master.zip
+Or you can browse for individual posters here: https://github.com/pddring/computing-keywords/tree/master/medium-quality
+
+Preview
+=======
 
 ![Algorithm](https://raw2.github.com/pddring/computing-keywords/master/low-quality/algorithm.png)
 ![Debug](https://raw2.github.com/pddring/computing-keywords/master/low-quality/debug.png)
