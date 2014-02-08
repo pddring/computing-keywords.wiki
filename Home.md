@@ -5,7 +5,9 @@ Glossary of keywords for KS1 and KS2 Computing Curriculum
 
 These images are designed to be used as classroom posters for the UK 2014 Computing Curriculum.
 
-Every effort has been made to try to use copyright free images but if you believe a copyrighted image has been used by mistake please contact the author.
+Every effort has been made to try to use or create copyright free images but if you believe a copyrighted image has been used by mistake please contact the author.
+
+You are free to adapt, share and reproduce these images. If they're useful to you that's great but please don't sell them or claim credit for them - they're designed to be freely available for teachers & students.
 
 Download
 ========
