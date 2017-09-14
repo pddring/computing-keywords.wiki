@@ -17,16 +17,16 @@ Or you can browse for individual posters here: https://github.com/pddring/comput
 Preview
 =======
 
-![Algorithm](https://raw2.github.com/pddring/computing-keywords/master/low-quality/algorithm.png)
-![Debug](https://raw2.github.com/pddring/computing-keywords/master/low-quality/debug.png)
-![Input](https://raw2.github.com/pddring/computing-keywords/master/low-quality/input.png)
-![Process](https://raw2.github.com/pddring/computing-keywords/master/low-quality/process.png)
-![Output](https://raw2.github.com/pddring/computing-keywords/master/low-quality/output.png)
-![Program](https://raw2.github.com/pddring/computing-keywords/master/low-quality/program.png)
-![Sequence](https://raw2.github.com/pddring/computing-keywords/master/low-quality/sequence.png)
-![Selection](https://raw2.github.com/pddring/computing-keywords/master/low-quality/selection.png)
-![Repetition](https://raw2.github.com/pddring/computing-keywords/master/low-quality/repetition.png)
-![Variable](https://raw2.github.com/pddring/computing-keywords/master/low-quality/variable.png)
+![Algorithm](https://raw.githubusercontent.com/pddring/computing-keywords/master/low-quality/algorithm.png)
+![Debug](https://raw.githubusercontent.com/pddring/computing-keywords/master/low-quality/debug.png)
+![Input](https://raw.githubusercontent.com/pddring/computing-keywords/master/low-quality/input.png)
+![Process](https://raw.githubusercontent.com/pddring/computing-keywords/master/low-quality/process.png)
+![Output](https://raw.githubusercontent.com/pddring/computing-keywords/master/low-quality/output.png)
+![Program](https://raw.githubusercontent.com/pddring/computing-keywords/master/low-quality/program.png)
+![Sequence](https://raw.githubusercontent.com/pddring/computing-keywords/master/low-quality/sequence.png)
+![Selection](https://raw.githubusercontent.com/pddring/computing-keywords/master/low-quality/selection.png)
+![Repetition](https://raw.githubusercontent.com/pddring/computing-keywords/master/low-quality/repetition.png)
+![Variable](https://raw.githubusercontent.com/pddring/computing-keywords/master/low-quality/variable.png)
 
 Fonts
 =====
