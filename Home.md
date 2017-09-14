@@ -27,3 +27,15 @@ Preview
 ![Selection](https://raw2.github.com/pddring/computing-keywords/master/low-quality/selection.png)
 ![Repetition](https://raw2.github.com/pddring/computing-keywords/master/low-quality/repetition.png)
 ![Variable](https://raw2.github.com/pddring/computing-keywords/master/low-quality/variable.png)
+
+Fonts
+=====
+
+If you're interested in translating these posters into another language you may need the following fonts:
+* [CF Bad News by CloutierFontes](http://www.dafont.com/cf-bad-news.font) for the keywords
+
+* [Copacetix by copacetix.com](https://fonts2u.com/copacetix.font) for the definitions
+
+
+
+Please note that whilst these fonts are freely available for personal / non-commercial use, they are covered by separate licence agreements to the Creative Commons licence which lets you use and share this set of keyword posters. 
